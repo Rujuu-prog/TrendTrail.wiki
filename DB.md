@@ -6,7 +6,7 @@ erDiagram
         string name "ユーザー名"
         string email "メールアドレス"
         string password "hash化されたパスワード"
-        string role_id "Roleテーブルのid"
+        string role_id FK "Roleテーブルのid"
     }
     Role{
         string id PK "uuid"
