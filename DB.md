@@ -21,6 +21,14 @@ erDiagram
         string primary_category "カテゴリ1"
         string secondary_category "カテゴリ2"
     }
+    ITEMIMAGE {
+        string id PK "uuid"
+        string item_id FK "Itemテーブルのid"
+        string image_url "画像のURL"
+        string description "画像の説明"
+        number order "表示順序"
+    }
+
     CART {
         string id PK "uuid"
         string user_id FK "Userテーブルのid"
@@ -81,6 +89,7 @@ erDiagram
 　　USER ||--||ROLE : "has_role"
 　　CART ||--o{ CARTITEMS : "contains"
 　　ITEM ||--o{ CARTITEMS : "included_in"
+    ITEM ||--o{ ITEMIMAGE : "has_images"
 　　USER ||--o{ ORDER : "places"
 　　ORDER ||--o{ ORDERITEMS : "includes"
 　　ITEM ||--o{ ORDERITEMS : "ordered"
