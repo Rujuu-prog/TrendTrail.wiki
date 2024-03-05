@@ -1,9 +1,13 @@
 - 設計
   - [DB](https://github.com/Rujuu-prog/TrendTrail/wiki/DB)
-  - [SignUp画面](https://github.com/Rujuu-prog/TrendTrail/wiki/SignUp%E7%94%BB%E9%9D%A2)
-  - [SignIn画面](https://github.com/Rujuu-prog/TrendTrail/wiki/SignIn%E7%94%BB%E9%9D%A2)
-  - Home画面
-  - 商品一覧画面
-  - 商品詳細画面
-  - 購入画面
-  - 設定画面
+  - 画面
+    - 共通
+      - [SignUp画面](https://github.com/Rujuu-prog/TrendTrail/wiki/SignUp%E7%94%BB%E9%9D%A2)
+      - [SignIn画面](https://github.com/Rujuu-prog/TrendTrail/wiki/SignIn%E7%94%BB%E9%9D%A2)
+    - Customer
+      - [Dashboard画面](https://github.com/Rujuu-prog/TrendTrail/wiki/Dashboard%E7%94%BB%E9%9D%A2)
+      - 商品一覧画面
+      - 商品詳細画面
+      - 購入画面
+      - 設定画面
+    - Sales
