@@ -8,7 +8,7 @@
       - [ヘッダー](https://github.com/Rujuu-prog/TrendTrail/wiki/%E3%83%98%E3%83%83%E3%83%80%E3%83%BC)
     - Customer
       - [Dashboard画面](https://github.com/Rujuu-prog/TrendTrail/wiki/Dashboard%E7%94%BB%E9%9D%A2)
-      - 商品一覧画面
+      - [商品一覧画面](https://github.com/Rujuu-prog/TrendTrail/wiki/%E5%95%86%E5%93%81%E4%B8%80%E8%A6%A7%E7%94%BB%E9%9D%A2)
       - 商品詳細画面
       - 購入画面
       - 設定画面
