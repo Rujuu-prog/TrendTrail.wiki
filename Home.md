@@ -1,1 +1,3 @@
-Welcome to the TrendTrail wiki!
+# TrendTrail
+## About
+最新のトレンドがわかるECサイト(Demo)
