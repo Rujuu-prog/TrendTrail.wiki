@@ -1,5 +1,6 @@
 - 設計
-  - [DB](https://github.com/Rujuu-prog/TrendTrail/wiki/DB)
+  - DB
+    - [ER図](https://github.com/Rujuu-prog/TrendTrail/wiki/DB)
   - 画面
     - 共通
       - [SignUp画面](https://github.com/Rujuu-prog/TrendTrail/wiki/SignUp%E7%94%BB%E9%9D%A2)
