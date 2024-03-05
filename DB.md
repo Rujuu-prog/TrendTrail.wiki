@@ -8,7 +8,7 @@ erDiagram
         string password "hash化されたパスワード"
         string role_id FK "Roleテーブルのid"
     }
-    Role{
+    ROLE{
         string id PK "uuid"
         string name "role名(salse, customer)"
     }
