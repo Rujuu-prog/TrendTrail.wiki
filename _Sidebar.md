@@ -1,6 +1,7 @@
 - 設計
   - [DB](https://github.com/Rujuu-prog/TrendTrail/wiki/DB)
-  - Login画面
+  - SignUp画面
+  - [SignIn画面](https://github.com/Rujuu-prog/TrendTrail/wiki/SignIn%E7%94%BB%E9%9D%A2)
   - Home画面
   - 商品一覧画面
   - 商品詳細画面
