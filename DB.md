@@ -14,6 +14,7 @@ erDiagram
     }
     ITEM {
         string id PK "uuid"
+        string user_id FK "Userテーブルのid"
         string name "商品名"
         string description "商品詳細"
         number price "価格"
@@ -100,5 +101,5 @@ erDiagram
 　　USER ||--o{ LIKE : "likes"
 　　REVIEW ||--o{ LIKE : "liked_by"
 　　ITEM ||--o{ INVENTORY : "has_inventory"
-
+   USER ||--o{ ITEM: "has_item"
 ```
