@@ -86,7 +86,7 @@ erDiagram
     　　datetime last_update "最終更新日時"
 　　}
 
-　　USER ||--o{ CART : "creates"
+　　USER ||--o| CART : "creates"
 　　USER ||--||ROLE : "has_role"
 　　CART ||--o{ CARTITEMS : "contains"
 　　ITEM ||--o{ CARTITEMS : "included_in"
