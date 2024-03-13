@@ -13,3 +13,5 @@
       - 購入画面
       - 設定画面
     - Sales
+      - [Dashboard画面](https://github.com/Rujuu-prog/TrendTrail/wiki/Dashboard%E7%94%BB%E9%9D%A2(Sales))
+      - 商品登録画面
